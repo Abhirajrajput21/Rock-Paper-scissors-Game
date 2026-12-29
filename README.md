@@ -1,6 +1,6 @@
 # Rock Paper Scissors Game (Console Edition)
 
-A simple, interactive command-line **Rock, Paper, Scissors** game built using **Java** (or C/C++/Python). This project demonstrates core programming fundamentals, including conditional `if-else` logic, random number generation, and user input handling.
+A simple, interactive command-line **Rock, Paper, Scissors** game built using **Java**. This project demonstrates core programming fundamentals, including conditional `if-else` logic, random number generation, and user input handling.
 
 ---
 
